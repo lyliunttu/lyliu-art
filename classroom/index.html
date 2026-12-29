@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>教室｜劉亮延</title><meta name="description" content="實作課程的期末創作，依學期排列。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@300;400;600;700&display=swap"><style>
+:root{--measure:34rem;--wide:52rem;--fs:1rem;--cinnabar:#A8453A;
+  --ink:#F3EFE6;--ink-2:#EAE5DA;--ink-3:#E3DDD0;--paper:#1F1B17;--paper-dim:#4C4740;--muted:#7A746B;
+  --gold:#8C6D3F;--gold-dim:#B39868;--rule:rgba(31,27,23,.14)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:"Noto Serif TC","EB Garamond","Songti TC",serif;
+  font-size:var(--fs);line-height:1.875;font-feature-settings:"palt" 1;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--gold);text-underline-offset:.25em;text-decoration-thickness:.5px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--cinnabar);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.35rem}
+section{padding:2.6rem 0}
+section+section{border-top:1px solid var(--rule)}
+.nav{display:flex;justify-content:space-between;align-items:baseline;padding:1.2rem 0 .9rem;border-bottom:1px solid var(--rule);
+  font-family:"EB Garamond",serif;font-style:italic;font-size:.95rem;letter-spacing:.04em;color:var(--muted)}
+.nav .home{color:var(--paper);text-decoration:none}
+.nav .home i{display:inline-block;width:.55em;height:.55em;background:var(--cinnabar);margin-right:.6em;vertical-align:.05em}
+.nav a{color:var(--muted);text-decoration:none}
+h1{font-size:1.75rem;font-weight:600;line-height:1.4;margin:0;letter-spacing:.04em}
+h1 .en{display:block;font-family:"EB Garamond",serif;font-style:italic;font-size:1.05rem;font-weight:400;color:var(--gold);letter-spacing:.02em;margin-top:.35rem}
+.eyebrow{font-family:"Noto Sans TC",sans-serif;font-size:.72rem;letter-spacing:.2em;color:var(--muted);margin:0 0 1rem}
+p{margin:0 0 1.05em;text-align:justify;overflow-wrap:break-word;line-break:strict}
+p:last-child{margin-bottom:0}
+p i,p em{font-family:"EB Garamond",serif;font-style:italic;font-size:1.04em}
+.lead{font-size:1rem;line-height:1.875}
+.pending{color:var(--cinnabar)}
+figure{margin:1.8rem 0}
+figure img{border-radius:1px;width:100%;object-fit:cover;background:var(--ink-2);color:transparent}
+figcaption{font-family:"Noto Sans TC",sans-serif;font-size:.74rem;line-height:1.75;color:var(--muted);margin-top:.7rem;text-align:center}
+figcaption b{color:var(--paper-dim);font-weight:500}
+footer{padding:3rem 0 4rem;text-align:center;color:var(--muted);font-family:"Noto Sans TC",sans-serif;font-size:.78rem;line-height:2;border-top:1px solid var(--rule);margin-top:2.6rem}
+footer .cjk{font-family:"Noto Serif TC",serif;font-size:1.5rem;letter-spacing:.5em;text-indent:.5em;color:var(--paper);margin-bottom:.5rem}
+footer .lat{font-family:"EB Garamond",serif;font-style:italic;font-size:1.05rem;color:var(--gold);margin-bottom:1.6rem}
+@media (min-width:46rem){:root{--fs:1rem}.wrap{padding:0 2rem}section{padding:3.4rem 0}}
+footer.seal .wm{width:min(22rem,88%);height:auto;margin:0 auto 1.4rem;display:block}
+footer.seal .stamp{width:5.2rem;height:auto;margin:0 auto 1.8rem;display:block}
+
+.band{display:none}
+@media (min-width:58rem){
+  body[data-desktop="wide"] .band{display:block;position:relative;width:var(--wide);max-width:calc(100vw - 4rem);left:50%;transform:translateX(-50%);margin:1.6rem 0 0}
+  .band img{width:100%;aspect-ratio:2500/480;object-fit:cover;display:block;border-radius:1px}
+  .band .cap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+  .band .cap b{color:#fff;font-family:"Noto Serif TC",serif;font-weight:500;font-size:1.9rem;letter-spacing:.22em;text-indent:.22em;line-height:1.3}
+  .band .cap small{font-family:"Noto Sans TC",sans-serif;font-size:.75rem;letter-spacing:.34em;text-indent:.34em;margin-top:.5rem}
+  body[data-desktop="wide"] .band ~ .head h1:not(.company){display:none}
+  body[data-desktop="wide"] .has-band .cover{display:none}
+}
+
+.mast .portraits{display:flex;justify-content:center;align-items:center;gap:.7rem;margin:1.6rem auto 0}
+.mast .portraits img{width:6.8rem;height:8.5rem;object-fit:cover;border-radius:50%;display:block}
+.mast{padding:3.2rem 0 1.6rem;text-align:center}
+.mast .seal{display:inline-block;width:.8rem;height:.8rem;background:var(--cinnabar);margin-bottom:1.4rem}
+.mast h1{font-size:2.2rem;letter-spacing:.5em;text-indent:.5em;font-weight:600;line-height:1.3}
+.mast .en{letter-spacing:.04em;font-size:1.15rem}
+.mast .tag{font-family:"Noto Sans TC",sans-serif;font-size:.74rem;letter-spacing:.2em;color:var(--muted);margin-top:1.2rem}
+.menu{list-style:none;margin:0;padding:1.2rem 0 .4rem;display:grid;grid-template-columns:1fr 1fr;gap:0 1.6rem}
+.menu li{border-top:1px solid var(--rule)}
+.menu a{display:flex;justify-content:space-between;align-items:baseline;padding:.8rem .2rem;text-decoration:none;color:var(--paper);font-size:1.08rem;letter-spacing:.06em}
+.menu a .en{font-family:"EB Garamond",serif;font-style:italic;font-size:.92rem;color:var(--gold)}
+.menu a:hover{color:var(--gold)}
+.bio p{font-size:1rem}
+.bio.en p{font-family:"EB Garamond",serif;font-size:1.12rem;line-height:1.75;text-align:left}
+.bio.en p i{font-size:1em}
+.social{list-style:none;margin:0;padding:0}
+.social li{border-top:1px solid var(--rule)}
+.social li:last-child{border-bottom:1px solid var(--rule)}
+.social a{display:flex;justify-content:space-between;gap:.7rem;padding:.7rem .35rem;font-size:.94rem;color:var(--paper);text-decoration:none}
+.social .d{font-family:"Noto Sans TC",sans-serif;font-size:.78rem;color:var(--muted)}
+@media (max-width:30rem){.menu{grid-template-columns:1fr}}
+
+.head{padding:2.6rem 0 0}
+.head p{font-family:"Noto Sans TC",sans-serif;font-size:.78rem;letter-spacing:.08em;color:var(--muted);margin:1.1rem 0 0;line-height:1.9;text-align:left}
+.jump{display:flex;gap:.5rem;margin:1.4rem 0 0;padding:0 0 2.4rem;list-style:none;flex-wrap:wrap}
+.jump a{display:inline-block;font-family:"Noto Sans TC",sans-serif;font-size:.74rem;letter-spacing:.14em;color:var(--cinnabar);border:1px solid rgba(168,69,58,.4);padding:.34rem .7rem .3rem;border-radius:2px;text-decoration:none;line-height:1.5}
+.jump a:hover{background:rgba(168,69,58,.08)}
+.decade{display:flex;align-items:baseline;gap:.9rem;padding:2.2rem 0 .9rem;border-top:1px solid var(--rule)}
+.decade h2{margin:0;font-family:"EB Garamond",serif;font-size:1.5rem;font-weight:500;letter-spacing:.04em;color:var(--paper-dim);font-variant-numeric:tabular-nums}
+.decade span{font-family:"Noto Sans TC",sans-serif;font-size:.72rem;letter-spacing:.16em;color:var(--muted)}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-top:1px solid var(--rule)}
+.list li:last-child{border-bottom:1px solid var(--rule)}
+.item{display:grid;grid-template-columns:4.6rem 1fr;gap:1rem;padding:1.1rem .2rem;text-decoration:none;color:var(--paper)}
+.item:hover{background:rgba(140,109,63,.07)}
+.thumb{width:4.6rem;height:4.6rem;background:var(--ink-2);border-radius:1px;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;color:transparent}
+.thumb.none{display:flex;align-items:center;justify-content:center;font-family:"Noto Sans TC",sans-serif;font-size:.66rem;letter-spacing:.1em;color:var(--muted);text-align:center;line-height:1.5;background:var(--ink-3)}
+.year{font-family:"EB Garamond",serif;font-size:.92rem;letter-spacing:.08em;color:var(--gold);font-variant-numeric:tabular-nums;display:block;line-height:1.6}
+.t{font-size:1.16rem;font-weight:600;line-height:1.55;letter-spacing:.03em;display:block;text-wrap:balance}
+.t em{font-family:"EB Garamond",serif;font-style:italic;font-weight:400;font-size:.92rem;color:var(--paper-dim);letter-spacing:.02em;margin-left:.5em}
+.m{font-family:"Noto Sans TC",sans-serif;font-size:.76rem;line-height:1.85;color:var(--muted);margin-top:.3rem;display:block}
+.m b{font-weight:400;color:var(--paper-dim)}
+
+.langbar{display:flex;gap:.4rem;justify-content:flex-end;margin:0 0 1.2rem}
+.langbar button{font-family:"Noto Sans TC",sans-serif;font-size:.72rem;letter-spacing:.12em;background:none;border:1px solid var(--rule);color:var(--muted);padding:.3rem .68rem;border-radius:2px;cursor:pointer;line-height:1.5}
+.langbar button[aria-pressed="true"]{color:var(--ink);background:var(--gold);border-color:var(--gold)}
+.en-body p{font-family:"EB Garamond",serif;font-size:1.12rem;line-height:1.75;text-align:left}
+.en-body p i{font-size:1em}
+@media print{.langbar{display:none}.en-body{display:block!important}}
+
+/* 設計系統：字級、字距、顏色一律取自 build.py。右側註明沿用的元件 */
+.badge{display:inline-block;font-family:"Noto Sans TC",sans-serif;font-size:.72rem;letter-spacing:.18em;color:var(--gold);border:1px solid var(--gold-dim);padding:.4rem .7rem .35rem;border-radius:2px;line-height:1.4} /* 劇作頁 .badge */
+.exhead{padding-top:1.8rem} /* 節目冊 .phead */
+.exhead h1{margin-top:1rem;text-wrap:balance}
+.exsub{margin:.9rem 0 0;text-align:left}
+.exsub i{display:block;font-family:"EB Garamond",serif;font-size:1.05rem;color:var(--gold);letter-spacing:.02em} /* h1 .en */
+.credits{font-size:1rem;line-height:1.85;margin-top:1.6rem} /* 劇作頁「製作訊息」 */
+.credits dl{margin:0;display:grid;grid-template-columns:5.6rem 1fr;gap:.5rem .9rem}
+.credits dt,.guest label{font-family:"Noto Sans TC",sans-serif;font-size:.75rem;letter-spacing:.1em;color:var(--gold);line-height:1.7}
+.credits dt{padding-top:.3rem}.credits dd{margin:0}
+.book h2{font-size:1.2rem;font-weight:600;margin:0;letter-spacing:.06em;line-height:1.5} /* 節目冊 h2 */
+.book h2 .en,.book h2[lang=en]{font-family:"EB Garamond",serif}
+.book h2 .en{font-style:italic;font-size:.95rem;font-weight:400;color:var(--gold);margin-left:.7em;letter-spacing:.02em}
+.book .by{margin:0}
+.book .m{margin:.3rem 0 1.6rem} /* 清單 .m */
+.sig{margin-top:1.8rem;text-align:right;color:var(--paper-dim);font-size:.95rem} /* 散文 .sig */
+.chip,.turn button{display:inline-block;font-family:"Noto Sans TC",sans-serif;font-size:.74rem;letter-spacing:.14em;color:var(--cinnabar);background:none;border:1px solid rgba(168,69,58,.4);padding:.34rem .7rem .3rem;border-radius:2px;line-height:1.5;cursor:pointer;position:relative} /* 節目冊 .dl */
+.chip::after,.turn button::after{content:"";position:absolute;inset:-.55rem 0}
+.chip:hover,.turn button:hover{background:rgba(168,69,58,.08)}
+.turn button:disabled{color:var(--muted);border-color:var(--rule);background:none;cursor:default}
+.turn{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-family:"Noto Sans TC",sans-serif;font-size:.78rem;letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums} /* .pager */
+.langbar.top{margin:1.2rem 0 0}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.pit:focus-visible{outline:2px solid var(--cinnabar);outline-offset:3px}
+.menu li:last-child:nth-child(odd){grid-column:1/-1}
+.mast .tag{text-align:center}
+.wide{width:100%}
+@media (min-width:58rem){.wide{width:var(--wide);position:relative;left:50%;transform:translateX(-50%)}}
+.table{display:flex;align-items:flex-end;gap:2.2%;margin:2.6rem 0 0;padding:0 0 1px;border-bottom:1px solid var(--rule)}
+.table a{display:block;min-width:0}
+.table img{width:100%;height:auto;border-radius:1px;box-shadow:0 1px 5px rgba(31,27,23,.16)}
+.cap{font-family:"Noto Sans TC",sans-serif;font-size:.74rem;line-height:1.75;color:var(--muted);margin:.7rem 0 0;text-align:center} /* figcaption */
+.guest label{display:block;margin:1.2rem 0 .3rem}
+.guest :is(input,select,textarea){width:100%;font:inherit;font-size:1rem;line-height:1.875;color:var(--paper);background:transparent;border:1px solid var(--rule);border-radius:2px;padding:.5rem .7rem}
+.guest select{height:2.9rem;padding-block:0}
+.guest textarea{resize:vertical;display:block}
+.gfoot{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-family:"Noto Sans TC",sans-serif;font-size:.78rem;color:var(--muted)}
+.note{font-family:"Noto Sans TC",sans-serif;font-size:.8rem;line-height:1.9;color:var(--muted);text-align:left;margin:1.4rem 0 0} /* 節目冊 .note */
+#glist{list-style:none;margin:1.8rem 0 0;padding:0}
+#glist li{border-top:1px solid var(--rule);padding:1.1rem .2rem}
+#glist li:last-child{border-bottom:1px solid var(--rule)}
+#glist p{white-space:pre-wrap;text-align:left;margin:0;overflow-wrap:anywhere}
+#glist div{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.3rem}
+/* 語言：英文內文沿用 .en-body p（1.12rem／1.75，靠左） */
+.en-t,[data-lang=en] .zh,[data-lang=zh] .eo{display:none}
+[data-lang=en] .en-t{display:inline}[data-lang=en] div.en-t{display:block}
+[data-lang=en]{font-family:"EB Garamond","Noto Serif TC",serif}
+.en-t p,[data-lang=en] .credits dd,[data-lang=en] .book .by,[data-lang=en] .guest>p:not(.eyebrow):not(.note){font-size:1.12rem;line-height:1.75;text-align:left}
+[data-lang=en] h1{font-weight:500}
+[data-lang=en] h1 .en{display:inline;margin:0!important;font:inherit;font-style:normal!important;letter-spacing:inherit;color:inherit!important}
+[data-lang=en] .mast h1{letter-spacing:.04em;text-indent:0}
+[data-lang=en] .menu a .en{font-style:normal;font-size:1.08rem;color:inherit}
+.pit{background:var(--ink-3);padding:1.8rem 1.35rem;overflow:hidden;outline-offset:3px;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.vol{position:relative;margin:0 auto;aspect-ratio:var(--r);width:min(100%,calc(min(76vh,42rem)*var(--r)));perspective:2600px;cursor:pointer;transition:transform .8s cubic-bezier(.45,.05,.35,1)}
+.vol div{position:absolute;overflow:hidden}
+.vol .pg{background:#fff;box-shadow:0 1px 5px rgba(31,27,23,.16)}
+.vol .none{visibility:hidden}
+.vol .A,.vol .B{inset:0 auto 0 0;width:50%}.vol .B{left:50%}
+.vol .leaf{inset:0 auto 0 50%;width:50%;overflow:visible;transform-style:preserve-3d;transform-origin:0 50%;z-index:3;display:none}
+.vol .leaf>div{inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.vol .bk{transform:rotateY(180deg)}
+.vol img{position:absolute;top:0;left:0;width:200%;height:100%;max-width:none;object-fit:fill;background:none;-webkit-user-drag:none}
+.vol .second img{left:-100%}
+.vol i{position:absolute;inset:0;background:#1F1B17;opacity:0;pointer-events:none}
+.vol.up .A,.vol.up .B{inset:0 0 auto 0;width:auto;height:50%}.vol.up .B{top:50%}
+.vol.up .leaf{inset:50% 0 auto 0;width:auto;height:50%;transform-origin:50% 0}
+.vol.up .bk{transform:rotateX(180deg)}
+.vol.up img{width:100%;height:200%}.vol.up .second img{left:0;top:-100%}
+</style></head>
+<body data-desktop="wide" data-lang="zh"><div class="wrap"><div class="nav"><a class="home" href="../"><i></i>Liang-Yen Liu</a><a href="../">Home</a></div><div class="langbar top"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button></div><header class="head"><h1><span class="zh">教室</span><span class="en">Classroom</span></h1><p><span class="zh">實作課程的期末創作，依學期由近至遠排列。</span><span class="en-t" lang="en">Final works from studio courses, by semester, most recent first.</span></p></header><div class="decade" style="margin-top:2.4rem"><h2>2026</h2><span><span class="zh">115學年度第1學期</span><span class="en-t" lang="en">Fall semester</span></span></div><ul class="list"><li><a class="item" href="if-you-find-the-eyes/"><span class="thumb"><img src="../images/classroom/liangyu/cover.jpg" alt=""></span><span><span class="year">2027.1.5</span><span class="t"><span class="zh"><span style="white-space:nowrap">如果找到眼睛</span><wbr><span style="white-space:nowrap">就是一張臉</span></span><span class="en-t" lang="en">If You Find the Eyes, It’s a Face</span></span><span class="m"><span class="zh">攝影書展　<b>五本</b>　兒童戲劇創作，兒童文學研究所碩士班</span><span class="en-t" lang="en">Photobook exhibition　<b>Five books</b>　Theater Creation for Children, master’s program</span></span></span></a></li></ul><footer class="seal"><img class="stamp" src="../images/company/%E5%8A%89%E4%BA%AE%E5%BB%B6_%E7%AB%A0.png" alt="劉亮延"><span class="zh">lyliu.art　作品著作權屬各作者所有</span><span class="en-t" lang="en">lyliu.art　All works © their authors</span></footer></div>
+<script>{
+const K='lyliu-lang';function lang(l,save){const b=document.body;b.dataset.lang=l;document.querySelectorAll('.langbar button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.lang===l)));document.documentElement.lang=l==='en'?'en':'zh-Hant';
+ document.querySelectorAll('section').forEach(s=>{const z=s.querySelector(':scope>.zh-body'),e=s.querySelector(':scope>.en-body');if(z&&e){z.hidden=l==='en';e.hidden=l!=='en';}});
+ document.dispatchEvent(new Event('langchange'));if(save)try{localStorage.setItem(K,l)}catch(e){}}
+document.querySelectorAll('.langbar button').forEach(s=>s.addEventListener('click',()=>lang(s.dataset.lang,true)));
+{let l='zh';try{l=localStorage.getItem(K)||'zh'}catch(e){}lang(l==='en'?'en':'zh');}
+}</script></body></html>

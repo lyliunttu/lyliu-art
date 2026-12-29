@@ -1,13 +1,7 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>劉亮延 Liang-Yen Liu</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@300;400;600;700&display=swap">
-<style>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>劉亮延 Liang-Yen Liu</title><meta name="description" content="劉亮延的創作、評論與研究。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@300;400;600;700&display=swap"><style>
 :root{--measure:34rem;--wide:52rem;--fs:1rem;--cinnabar:#A8453A;
   --ink:#F3EFE6;--ink-2:#EAE5DA;--ink-3:#E3DDD0;--paper:#1F1B17;--paper-dim:#4C4740;--muted:#7A746B;
   --gold:#8C6D3F;--gold-dim:#B39868;--rule:rgba(31,27,23,.14)}
@@ -106,21 +100,87 @@ footer.seal .stamp{width:5.2rem;height:auto;margin:0 auto 1.8rem;display:block}
 .en-body p{font-family:"EB Garamond",serif;font-size:1.12rem;line-height:1.75;text-align:left}
 .en-body p i{font-size:1em}
 @media print{.langbar{display:none}.en-body{display:block!important}}
-</style>
-</head>
-<body data-desktop="wide">
-<div class="wrap">
+
+/* 設計系統：字級、字距、顏色一律取自 build.py。右側註明沿用的元件 */
+.badge{display:inline-block;font-family:"Noto Sans TC",sans-serif;font-size:.72rem;letter-spacing:.18em;color:var(--gold);border:1px solid var(--gold-dim);padding:.4rem .7rem .35rem;border-radius:2px;line-height:1.4} /* 劇作頁 .badge */
+.exhead{padding-top:1.8rem} /* 節目冊 .phead */
+.exhead h1{margin-top:1rem;text-wrap:balance}
+.exsub{margin:.9rem 0 0;text-align:left}
+.exsub i{display:block;font-family:"EB Garamond",serif;font-size:1.05rem;color:var(--gold);letter-spacing:.02em} /* h1 .en */
+.credits{font-size:1rem;line-height:1.85;margin-top:1.6rem} /* 劇作頁「製作訊息」 */
+.credits dl{margin:0;display:grid;grid-template-columns:5.6rem 1fr;gap:.5rem .9rem}
+.credits dt,.guest label{font-family:"Noto Sans TC",sans-serif;font-size:.75rem;letter-spacing:.1em;color:var(--gold);line-height:1.7}
+.credits dt{padding-top:.3rem}.credits dd{margin:0}
+.book h2{font-size:1.2rem;font-weight:600;margin:0;letter-spacing:.06em;line-height:1.5} /* 節目冊 h2 */
+.book h2 .en,.book h2[lang=en]{font-family:"EB Garamond",serif}
+.book h2 .en{font-style:italic;font-size:.95rem;font-weight:400;color:var(--gold);margin-left:.7em;letter-spacing:.02em}
+.book .by{margin:0}
+.book .m{margin:.3rem 0 1.6rem} /* 清單 .m */
+.sig{margin-top:1.8rem;text-align:right;color:var(--paper-dim);font-size:.95rem} /* 散文 .sig */
+.chip,.turn button{display:inline-block;font-family:"Noto Sans TC",sans-serif;font-size:.74rem;letter-spacing:.14em;color:var(--cinnabar);background:none;border:1px solid rgba(168,69,58,.4);padding:.34rem .7rem .3rem;border-radius:2px;line-height:1.5;cursor:pointer;position:relative} /* 節目冊 .dl */
+.chip::after,.turn button::after{content:"";position:absolute;inset:-.55rem 0}
+.chip:hover,.turn button:hover{background:rgba(168,69,58,.08)}
+.turn button:disabled{color:var(--muted);border-color:var(--rule);background:none;cursor:default}
+.turn{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-family:"Noto Sans TC",sans-serif;font-size:.78rem;letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums} /* .pager */
+.langbar.top{margin:1.2rem 0 0}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.pit:focus-visible{outline:2px solid var(--cinnabar);outline-offset:3px}
+.menu li:last-child:nth-child(odd){grid-column:1/-1}
+.mast .tag{text-align:center}
+.wide{width:100%}
+@media (min-width:58rem){.wide{width:var(--wide);position:relative;left:50%;transform:translateX(-50%)}}
+.table{display:flex;align-items:flex-end;gap:2.2%;margin:2.6rem 0 0;padding:0 0 1px;border-bottom:1px solid var(--rule)}
+.table a{display:block;min-width:0}
+.table img{width:100%;height:auto;border-radius:1px;box-shadow:0 1px 5px rgba(31,27,23,.16)}
+.cap{font-family:"Noto Sans TC",sans-serif;font-size:.74rem;line-height:1.75;color:var(--muted);margin:.7rem 0 0;text-align:center} /* figcaption */
+.guest label{display:block;margin:1.2rem 0 .3rem}
+.guest :is(input,select,textarea){width:100%;font:inherit;font-size:1rem;line-height:1.875;color:var(--paper);background:transparent;border:1px solid var(--rule);border-radius:2px;padding:.5rem .7rem}
+.guest select{height:2.9rem;padding-block:0}
+.guest textarea{resize:vertical;display:block}
+.gfoot{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-family:"Noto Sans TC",sans-serif;font-size:.78rem;color:var(--muted)}
+.note{font-family:"Noto Sans TC",sans-serif;font-size:.8rem;line-height:1.9;color:var(--muted);text-align:left;margin:1.4rem 0 0} /* 節目冊 .note */
+#glist{list-style:none;margin:1.8rem 0 0;padding:0}
+#glist li{border-top:1px solid var(--rule);padding:1.1rem .2rem}
+#glist li:last-child{border-bottom:1px solid var(--rule)}
+#glist p{white-space:pre-wrap;text-align:left;margin:0;overflow-wrap:anywhere}
+#glist div{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.3rem}
+/* 語言：英文內文沿用 .en-body p（1.12rem／1.75，靠左） */
+.en-t,[data-lang=en] .zh,[data-lang=zh] .eo{display:none}
+[data-lang=en] .en-t{display:inline}[data-lang=en] div.en-t{display:block}
+[data-lang=en]{font-family:"EB Garamond","Noto Serif TC",serif}
+.en-t p,[data-lang=en] .credits dd,[data-lang=en] .book .by,[data-lang=en] .guest>p:not(.eyebrow):not(.note){font-size:1.12rem;line-height:1.75;text-align:left}
+[data-lang=en] h1{font-weight:500}
+[data-lang=en] h1 .en{display:inline;margin:0!important;font:inherit;font-style:normal!important;letter-spacing:inherit;color:inherit!important}
+[data-lang=en] .mast h1{letter-spacing:.04em;text-indent:0}
+[data-lang=en] .menu a .en{font-style:normal;font-size:1.08rem;color:inherit}
+.pit{background:var(--ink-3);padding:1.8rem 1.35rem;overflow:hidden;outline-offset:3px;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.vol{position:relative;margin:0 auto;aspect-ratio:var(--r);width:min(100%,calc(min(76vh,42rem)*var(--r)));perspective:2600px;cursor:pointer;transition:transform .8s cubic-bezier(.45,.05,.35,1)}
+.vol div{position:absolute;overflow:hidden}
+.vol .pg{background:#fff;box-shadow:0 1px 5px rgba(31,27,23,.16)}
+.vol .none{visibility:hidden}
+.vol .A,.vol .B{inset:0 auto 0 0;width:50%}.vol .B{left:50%}
+.vol .leaf{inset:0 auto 0 50%;width:50%;overflow:visible;transform-style:preserve-3d;transform-origin:0 50%;z-index:3;display:none}
+.vol .leaf>div{inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.vol .bk{transform:rotateY(180deg)}
+.vol img{position:absolute;top:0;left:0;width:200%;height:100%;max-width:none;object-fit:fill;background:none;-webkit-user-drag:none}
+.vol .second img{left:-100%}
+.vol i{position:absolute;inset:0;background:#1F1B17;opacity:0;pointer-events:none}
+.vol.up .A,.vol.up .B{inset:0 0 auto 0;width:auto;height:50%}.vol.up .B{top:50%}
+.vol.up .leaf{inset:50% 0 auto 0;width:auto;height:50%;transform-origin:50% 0}
+.vol.up .bk{transform:rotateX(180deg)}
+.vol.up img{width:100%;height:200%}.vol.up .second img{left:0;top:-100%}
+</style></head>
+<body data-desktop="wide" data-lang="zh"><div class="wrap"><div class="langbar top"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button></div>
 <header class="mast">
     <span class="seal"></span>
-    <h1>劉亮延<span class="en" style="display:block;font-family:'EB Garamond',serif;font-style:italic;font-weight:400;color:var(--gold);margin-top:.4rem">Liang-Yen Liu</span></h1>
+    <h1><span class="zh">劉亮延</span><span class="en" style="display:block;font-family:'EB Garamond',serif;font-style:italic;font-weight:400;color:var(--gold);margin-top:.4rem">Liang-Yen Liu</span></h1>
     <div class="portraits"><img class="child" src="images/home/portrait-child.jpg" alt="劉亮延幼時" width="640" height="800"><img src="images/home/portrait.jpg" alt="劉亮延" width="640" height="800"></div>
-    <p class="tag">詩人　劇作家　劇場導演　策評人　客家人</p>
+    <p class="tag"><span class="zh">詩人　劇作家　劇場導演　策評人　客家人</span><span class="en-t" lang="en">Poet, playwright, theater director, curator and critic, Hakka</span></p>
   </header>
 
-  <ul class="menu"><li><a href="about/">關於<span class="en">About</span></a></li><li><a href="plays/">劇作<span class="en">Plays</span></a></li><li><a href="essays/">評論散文<span class="en">Essays</span></a></li><li><a href="videos/">影片<span class="en">Videos</span></a></li><li><a href="cv/">履歷<span class="en">Curriculum Vitae</span></a></li><li><a href="company/">劇團<span class="en">Company</span></a></li></ul>
+  <ul class="menu"><li><a href="about/"><span class="zh">關於</span><span class="en">About</span></a></li><li><a href="plays/"><span class="zh">劇作</span><span class="en">Plays</span></a></li><li><a href="essays/"><span class="zh">評論散文</span><span class="en">Essays</span></a></li><li><a href="videos/"><span class="zh">影片</span><span class="en">Videos</span></a></li><li><a href="classroom/"><span class="zh">教室</span><span class="en">Classroom</span></a></li><li><a href="cv/"><span class="zh">履歷</span><span class="en">Curriculum Vitae</span></a></li><li><a href="company/"><span class="zh">劇團</span><span class="en">Company</span></a></li></ul>
 
   <section class="bio">
-    <div class="langbar" data-for="bio"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">English</button></div>
+    
     <div class="zh-body">
       <p class="eyebrow">自述</p>
       <p>劉亮延，1991年畢業於國立臺東師院附設實驗小學六年五班。2006年創立李清照私人劇團感傷動作派。2015年取得國立交通大學社會與文化研究所文學博士。2024年起任教於國立臺東大學兒童文學研究所。著有劇作集《婦女生活十一種》（2021），詩集《牡丹刑》（2008）《有鬼》（2002）《你那菊花的年代》（1999）。編導劇目二十餘齣，策劃執行演出逾四百場，並製作四張專輯：《曹七巧》劇場原創音樂原聲帶（2008）、《馬伯司氏：劉欣然爵士京劇同名專輯》（2017）、《湘蘭圖：爵士臺灣戲曲現場收音專輯》（2024）、《歌仔曹七巧：台灣爵士戲曲專輯》（2025）。</p><p>童話的啟蒙讀本是《三隻小豬》。大野狼一吹氣，房子就全倒，這個畫面他一直記得，以致颱風至今在他眼裡都還是童話。他對草屋與木屋的屋主始終同情不捨，也覺得故事加在他們身上的道德評價莫名其妙，反叛之心從這裡開始。後來經歷地震，他知道磚房一樣會倒，反而替大野狼委屈，也為《三隻小豬》嫌貧愛富、幸災樂禍的階級觀念感到難過。兒時的閱讀啟蒙是英文漢聲出版社1982年出版的十二冊《中國童話》，古裝、妖怪、苦命青衣與大俠刺客，很早就成為他的平行宇宙，也讓他與現代社會長期格格不入。30歲以來投身戲曲創作，他才確認這是童年閱讀史留下的創傷。</p>
@@ -132,33 +192,19 @@ footer.seal .stamp{width:5.2rem;height:auto;margin:0 auto 1.8rem;display:block}
   </section>
 
   <section>
-    <p class="eyebrow">社群</p>
-    <ul class="social"><li><a href="https://orcid.org/0009-0008-8560-452X" rel="me noopener"><span>ORCID</span><span class="d">0009-0008-8560-452X</span></a></li><li><a href="https://www.facebook.com/liangyen" rel="noopener"><span>Facebook</span><span class="d">劉亮延</span></a></li><li><a href="https://www.instagram.com/ly0615_/" rel="noopener"><span>Instagram</span><span class="d">劉亮延 @ly0615_</span></a></li><li><a href="https://www.instagram.com/theatreofleeqingzhao2024/" rel="noopener"><span>Instagram</span><span class="d">李清照私人劇團感傷動作派</span></a></li><li><a href="https://www.youtube.com/@theatreofleeqingzhao" rel="noopener"><span>YouTube</span><span class="d">@theatreofleeqingzhao</span></a></li><li><a href="https://www.facebook.com/lqz2006" rel="noopener"><span>Facebook</span><span class="d">李清照私人劇團感傷動作派</span></a></li></ul>
+    <p class="eyebrow"><span class="zh">社群</span><span class="en-t" lang="en">Links</span></p>
+    <ul class="social"><li><a href="https://orcid.org/0009-0008-8560-452X" rel="me noopener"><span>ORCID</span><span class="d">0009-0008-8560-452X</span></a></li><li><a href="https://www.facebook.com/liangyen" rel="noopener"><span>Facebook</span><span class="d"><span class="zh">劉亮延</span><span class="en-t" lang="en">Liang-Yen Liu</span></span></a></li><li><a href="https://www.instagram.com/ly0615_/" rel="noopener"><span>Instagram</span><span class="d"><span class="zh">劉亮延</span><span class="en-t" lang="en">Liang-Yen Liu</span> @ly0615_</span></a></li><li><a href="https://www.instagram.com/theatreofleeqingzhao2024/" rel="noopener"><span>Instagram</span><span class="d"><span class="zh">李清照私人劇團感傷動作派</span><span class="en-t" lang="en">Theatre Company of LeeQingZhao</span></span></a></li><li><a href="https://www.youtube.com/@theatreofleeqingzhao" rel="noopener"><span>YouTube</span><span class="d">@theatreofleeqingzhao</span></a></li><li><a href="https://www.facebook.com/lqz2006" rel="noopener"><span>Facebook</span><span class="d"><span class="zh">李清照私人劇團感傷動作派</span><span class="en-t" lang="en">Theatre Company of LeeQingZhao</span></span></a></li></ul>
   </section>
 
 <footer class="seal">
   <img class="stamp" src="images/company/%E5%8A%89%E4%BA%AE%E5%BB%B6_%E7%AB%A0.png" alt="劉亮延">
-  lyliu.art　劇照著作權屬各攝影者所有
-</footer><script>
-(function(){
-  var KEY='lyliu-lang';
-  function apply(lang){
-    document.querySelectorAll('section').forEach(function(sec){
-      var zh=sec.querySelector(':scope > .zh-body'), en=sec.querySelector(':scope > .en-body');
-      if(!zh||!en) return;
-      zh.hidden=(lang==='en'); en.hidden=(lang!=='en');
-    });
-    document.querySelectorAll('.langbar button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===lang));});
-  }
-  var start='zh';
-  try{var s=localStorage.getItem(KEY); if(s==='en'||s==='zh') start=s;}catch(e){}
-  if(start==='en') apply('en');
-  document.addEventListener('click',function(e){
-    var b=e.target.closest('.langbar button'); if(!b) return;
-    apply(b.dataset.lang); try{localStorage.setItem(KEY,b.dataset.lang);}catch(err){}
-  });
-})();
-</script>
+  <span class="zh">lyliu.art　劇照著作權屬各攝影者所有</span><span class="en-t" lang="en">lyliu.art　Production photographs © their photographers</span>
+</footer>
 </div>
-</body>
-</html>
+<script>{
+const K='lyliu-lang';function lang(l,save){const b=document.body;b.dataset.lang=l;document.querySelectorAll('.langbar button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.lang===l)));document.documentElement.lang=l==='en'?'en':'zh-Hant';
+ document.querySelectorAll('section').forEach(s=>{const z=s.querySelector(':scope>.zh-body'),e=s.querySelector(':scope>.en-body');if(z&&e){z.hidden=l==='en';e.hidden=l!=='en';}});
+ document.dispatchEvent(new Event('langchange'));if(save)try{localStorage.setItem(K,l)}catch(e){}}
+document.querySelectorAll('.langbar button').forEach(s=>s.addEventListener('click',()=>lang(s.dataset.lang,true)));
+{let l='zh';try{l=localStorage.getItem(K)||'zh'}catch(e){}lang(l==='en'?'en':'zh');}
+}</script></body></html>
