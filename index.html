@@ -132,6 +132,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .table a{display:block;min-width:0}
 .table img{width:100%;height:auto;border-radius:1px;box-shadow:0 1px 5px rgba(31,27,23,.16)}
 .cap{font-family:"Noto Sans TC",sans-serif;font-size:.74rem;line-height:1.75;color:var(--muted);margin:.7rem 0 0;text-align:center} /* figcaption */
+#order p{text-align:left}
 .guest label{display:block;margin:1.2rem 0 .3rem}
 .guest :is(input,select,textarea){width:100%;font:inherit;font-size:1rem;line-height:1.875;color:var(--paper);background:transparent;border:1px solid var(--rule);border-radius:2px;padding:.5rem .7rem}
 .guest select{height:2.9rem;padding-block:0}
@@ -147,7 +148,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .en-t,[data-lang=en] .zh,[data-lang=zh] .eo{display:none}
 [data-lang=en] .en-t{display:inline}[data-lang=en] div.en-t{display:block}
 [data-lang=en]{font-family:"EB Garamond","Noto Serif TC",serif}
-.en-t p,[data-lang=en] .credits dd,[data-lang=en] .book .by,[data-lang=en] .guest>p:not(.eyebrow):not(.note){font-size:1.12rem;line-height:1.75;text-align:left}
+.en-t p,[data-lang=en] .credits dd,[data-lang=en] .book .by,[data-lang=en] :is(.guest,#order)>p:not(.eyebrow):not(.note){font-size:1.12rem;line-height:1.75;text-align:left}
 [data-lang=en] h1{font-weight:500}
 [data-lang=en] h1 .en{display:inline;margin:0!important;font:inherit;font-style:normal!important;letter-spacing:inherit;color:inherit!important}
 [data-lang=en] .mast h1{letter-spacing:.04em;text-indent:0}
